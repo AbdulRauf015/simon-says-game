@@ -1,0 +1,58 @@
+body{
+    background-color: black;
+    text-align: center;
+}
+
+h1{
+    font-family: "Playwrite GB J", cursive;
+    color: yellow;
+}
+h2{
+    font-family: "Playwrite GB J", cursive;
+    color: red;
+}
+
+.box-cointainer{
+display: flex;
+justify-content: center;
+
+}
+
+.box{
+    /* border: 8px solid black; */
+    border-radius: 20%;
+    margin: 1rem;
+    height:200px;
+    width: 200px;
+    transition: 1s ease-in-out;
+}
+.box1{
+    background-color: #f99b45;
+}
+
+.box2{
+    background-color: #d95980;
+}
+.box3{
+    background-color: #819ff9;
+}
+.box4{
+    background-color: #63aac0;
+}
+
+.gameFlash{
+    background-color: white;
+}
+.userFlash{
+    background-color: green;
+}
+.wrongFlash{
+    background-color: red;
+}
+
+.box:hover{
+        cursor:grab;
+        box-shadow: 2px 2px 2px 2px rgba(255, 0, 0, 0.836);
+        /* transform: scale(1.01); */
+}
+    
